@@ -1,1 +1,4 @@
-Welcome to the Sudoku.io wiki!
+Sudoku toy 프로젝트를 위한 위키 입니다.
+
+
+개발과정에 있었던 모든 이야기들을 위키에 기록하여 남겨두기로 합니다.
