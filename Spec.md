@@ -1,5 +1,4 @@
-# View
-
+# Core Function
 1. Sudoku 게임 로그인
  - 로그인 (upsert 형식으로 동작)
   - [ ] 아이디
@@ -30,8 +29,13 @@
   - [x] 난이도
   
 # Skill Set
- - 
-
-
+ - v1/back-end/spring-boot 모듈
+  - spring boot web, java, lombok
+  - mybatis, mysql
+  - spring boot test, swagger
+ - v1/front-end/react 모듈
+  - react-redux
+  - axios
+  - react-testing-library
 
 
