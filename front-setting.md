@@ -1,5 +1,5 @@
-# 프로젝트 초기 환경설정
-1. react app 초기 설정
+# 프로젝트 초기 환경설정  
+1. react app 초기 설정. 
 [cra에 typescript 추가하는 방법](https://create-react-app.dev/docs/adding-typescript/)
 ```
 create-react-app test --templates typescript
