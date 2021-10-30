@@ -1,9 +1,8 @@
 # View 구성
-
+ 
 
 # Directory 구조
-
-src
+src (예상)
  - api
  - hook
  - component
@@ -12,8 +11,9 @@ src
  - page
 
 # 키워드
-- atomic design
-- react HOOK
+- storybook (https://storybook.js.org/tutorials/intro-to-storybook/react/en/get-started/)
+- atomic design 
+- react HOOK 
 - VAC pattern
 - redux, reduxToolkit
 - redux-axios 라이브러리
