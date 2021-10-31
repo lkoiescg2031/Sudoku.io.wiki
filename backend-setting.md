@@ -32,7 +32,7 @@ psql: error: connection to server on socket "/tmp/.s.PGSQL.5432" failed: No such
 	Is the server running locally and accepting connections on that socket?
 ```
 
-A1. 서버를 시작해줌
+A1. [서버를 시작해줌](https://dba.stackexchange.com/questions/75214/postgresql-not-running-on-mac)
 ```
 pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start
 ```
