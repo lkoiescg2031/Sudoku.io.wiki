@@ -1,7 +1,11 @@
 # 개발 환경
-java version 8. 
-m1 mac bigsur. 
+
+java version 8
+
+m1 mac bigsur
+
 intellij   
+
 
 # spring 설정
 [spring initializr](https://start.spring.io/) 로 스프링 초기화
