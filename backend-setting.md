@@ -40,5 +40,6 @@ pg_ctl -D /usr/local/var/postgres -l /usr/local/var/postgres/server.log start
 # logger 설정
 
 [log4j2 설정](https://huisam.tistory.com/entry/log4j2)
+
 [log4jdbclog4j2](https://rimkongs.tistory.com/312)
 
