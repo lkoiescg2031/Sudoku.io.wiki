@@ -24,4 +24,7 @@ pg_ctl -D /usr/local/var/postgres -l logfile start
 
 [postgres spring 연동](https://velog.io/@jwpark06/SpringBoot%EC%97%90-JDBC%EB%A1%9C-Postgresql-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0)
 
+# logger 설정
+
+[loj4j2 설정](https://huisam.tistory.com/entry/log4j2)
 
