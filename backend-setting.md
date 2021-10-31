@@ -1,9 +1,23 @@
-1. [spring initializr](https://start.spring.io/) 로 스프링 초기화
-   - spring web, ...
+# 개발 환경
+java version 8
+m1 mac bigsur
+intellij 
 
-2. db 미 선정
-3. java version 8
+# spring 설정
+[spring initializr](https://start.spring.io/) 로 스프링 초기화
+  - spring web, mybatis framework, lombok, postgre jdbc, ...
 
- - 기타
-IDE : intellij
+# db 설정
+
+postgres mac 설치
+
+```
+brew install postgres
+initdb /usr/local/var/postgres
+brew services start postgresql
+pg_ctl -D /usr/local/var/postgres -l logfile start
+```
+
+[postgres spring 연동](https://velog.io/@jwpark06/SpringBoot%EC%97%90-JDBC%EB%A1%9C-Postgresql-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0)
+
 
